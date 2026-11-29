@@ -1,0 +1,12 @@
+{
+  "config": {
+    "name": "Skami-team",
+    "version": "0.1",
+    "max_responses": 5
+  },
+  "files": [
+    "doc1.txt",
+    "doc2.txt",
+    "doc3.txt"
+  ]
+}
